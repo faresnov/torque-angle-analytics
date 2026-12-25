@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {analyze} from './analysis.mjs';
+const specs={J:{torqueMin:10,torqueMax:20,angleMin:30,angleMax:60}};
+test('inclusive boundaries and combined failure buckets',()=>{const r=analyze({specs,measurements:[[10,60],[21,40],[15,61],[9,70]].map(([torque,angle],i)=>({id:String(i),joint:'J',torque,angle}))}).groups[0];assert.deepEqual([r.within,r.torqueOnly,r.angleOnly,r.both],[1,1,1,1]);});
+test('unknown specification remains unknown',()=>assert.deepEqual(analyze({specs,measurements:[{id:'1',joint:'K',torque:15,angle:40}]}).unknown,['1']));

@@ -1,0 +1,138 @@
+{
+  "specs": {
+    "DEMO-J1": {
+      "torqueMin": 10,
+      "torqueMax": 20,
+      "angleMin": 30,
+      "angleMax": 60
+    },
+    "DEMO-J2": {
+      "torqueMin": 12,
+      "torqueMax": 18,
+      "angleMin": 35,
+      "angleMax": 55
+    }
+  },
+  "measurements": [
+    {
+      "id": "measurement-0",
+      "joint": "DEMO-J1",
+      "torque": 12,
+      "angle": 35
+    },
+    {
+      "id": "measurement-1",
+      "joint": "DEMO-J1",
+      "torque": 13,
+      "angle": 42
+    },
+    {
+      "id": "measurement-2",
+      "joint": "DEMO-J1",
+      "torque": 14,
+      "angle": 49
+    },
+    {
+      "id": "measurement-3",
+      "joint": "DEMO-J1",
+      "torque": 15,
+      "angle": 56
+    },
+    {
+      "id": "measurement-4",
+      "joint": "DEMO-J1",
+      "torque": 16,
+      "angle": 63
+    },
+    {
+      "id": "measurement-5",
+      "joint": "DEMO-J1",
+      "torque": 17,
+      "angle": 39
+    },
+    {
+      "id": "measurement-6",
+      "joint": "DEMO-J1",
+      "torque": 18,
+      "angle": 46
+    },
+    {
+      "id": "measurement-7",
+      "joint": "DEMO-J1",
+      "torque": 19,
+      "angle": 53
+    },
+    {
+      "id": "measurement-8",
+      "joint": "DEMO-J1",
+      "torque": 20,
+      "angle": 60
+    },
+    {
+      "id": "measurement-9",
+      "joint": "DEMO-J1",
+      "torque": 12,
+      "angle": 36
+    },
+    {
+      "id": "measurement-10",
+      "joint": "DEMO-J2",
+      "torque": 13,
+      "angle": 43
+    },
+    {
+      "id": "measurement-11",
+      "joint": "DEMO-J2",
+      "torque": 14,
+      "angle": 50
+    },
+    {
+      "id": "measurement-12",
+      "joint": "DEMO-J2",
+      "torque": 15,
+      "angle": 57
+    },
+    {
+      "id": "measurement-13",
+      "joint": "DEMO-J2",
+      "torque": 16,
+      "angle": 64
+    },
+    {
+      "id": "measurement-14",
+      "joint": "DEMO-J2",
+      "torque": 17,
+      "angle": 40
+    },
+    {
+      "id": "measurement-15",
+      "joint": "DEMO-J2",
+      "torque": 18,
+      "angle": 47
+    },
+    {
+      "id": "measurement-16",
+      "joint": "DEMO-J2",
+      "torque": 19,
+      "angle": 54
+    },
+    {
+      "id": "measurement-17",
+      "joint": "DEMO-J2",
+      "torque": 20,
+      "angle": 61
+    },
+    {
+      "id": "measurement-18",
+      "joint": "DEMO-J2",
+      "torque": 12,
+      "angle": 37
+    },
+    {
+      "id": "measurement-19",
+      "joint": "DEMO-J2",
+      "torque": 13,
+      "angle": 44
+    }
+  ]
+}
