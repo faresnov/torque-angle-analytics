@@ -42,3 +42,7 @@ Current source version: **v0.2.0**.
 - [Quality Engineering Toolkit](https://github.com/faresnov/quality-engineering-toolkit) — Fault prioritization and action tracking
 
 [All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/torque-angle-analytics/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
+
+## Faresnov Engineering ecosystem
+
+Part of [Faresnov Engineering](https://faresnov.com/engineering), an independent collection of practical open-source analysis tools. Use [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) for manufacturing test summaries and homogeneous continuous-measurement I-MR analysis; this toolkit focuses on fastening data and supplied limits. Inputs remain separate. See the [software catalog](https://faresnov.com/engineering) for repositories, demos and tutorials.
