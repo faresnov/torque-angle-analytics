@@ -1,4 +1,6 @@
-# Torque Angle Analytics
+# Torque & Angle Analytics
+
+**Explore fastening measurements and specification deviations with transparent analytics.** Uses fictional measurements and limits.
 
 [![Automated release](https://github.com/faresnov/torque-angle-analytics/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/torque-angle-analytics/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/torque-angle-analytics?include_prereleases)](https://github.com/faresnov/torque-angle-analytics/releases)
 
@@ -33,3 +35,10 @@ MIT. Contributions and issue reports welcome.
 - [Contributing](CONTRIBUTING.md)
 
 Current source version: **v0.2.0**.
+
+## Explore related projects
+
+- [Shopfloor Insights](https://github.com/faresnov/shopfloor-insights) — Shift-level test and failure analytics
+- [Quality Engineering Toolkit](https://github.com/faresnov/quality-engineering-toolkit) — Fault prioritization and action tracking
+
+[All projects and visual demos](https://faresnov.com/#open-source) · [Report an issue](https://github.com/faresnov/torque-angle-analytics/issues) · [Contribution guide](CONTRIBUTING.md). Please use only fictional reproductions when filing issues.
