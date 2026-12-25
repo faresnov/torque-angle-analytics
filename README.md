@@ -1,5 +1,7 @@
 # Torque Angle Analytics
 
+[![Automated release](https://github.com/faresnov/torque-angle-analytics/actions/workflows/release.yml/badge.svg)](https://github.com/faresnov/torque-angle-analytics/actions/workflows/release.yml) [![Releases](https://img.shields.io/github/v/release/faresnov/torque-angle-analytics?include_prereleases)](https://github.com/faresnov/torque-angle-analytics/releases)
+
 Summarize a hypothetical fastening dataset by joint, distinguishing torque, angle, combined failures and unknown specifications. Configurable limits are not production recommendations.
 
 An independently written, MIT-licensed portfolio project by [Fares Al-Shubeilat](https://faresnov.com). This repository contains only original code and synthetic examples; no employer or research participant records.
@@ -22,3 +24,12 @@ The demo reads the supplied synthetic example. Adapt the exported functions to y
 ## License
 
 MIT. Contributions and issue reports welcome.
+
+## Versioned release & technical guide
+
+- [Download source releases](https://github.com/faresnov/torque-angle-analytics/releases)
+- [Engineering tutorial and input/output reference](docs/ENGINEERING_GUIDE.md)
+- [Changelog](CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md)
+
+Current source version: **v0.2.0**.
